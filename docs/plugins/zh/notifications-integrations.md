@@ -2032,7 +2032,7 @@ Install: `dsh plugin --profile web add github:wertyBSd/dsh-local-llm`
 
 Repository: `WhitePlusMS/dsh-git-graph`
 
-Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.
+Review Git history and diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar. The model tool is read-only.
 
 Install: `dsh plugin --profile web add github:WhitePlusMS/dsh-git-graph`
 

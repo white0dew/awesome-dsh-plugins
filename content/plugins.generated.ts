@@ -150547,7 +150547,7 @@ export const plugins = [
     name: "dsh-git-graph",
     repoUrl: "https://github.com/WhitePlusMS/dsh-git-graph",
     repository: "WhitePlusMS/dsh-git-graph",
-    description: {"en":"Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.","zh":"Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory."},
+    description: {"en":"Review Git history and diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar. The model tool is read-only.","zh":"Review Git history and diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar. The model tool is read-only."},
     category: "notifications-integrations",
     primaryAction: {"type":"copy-install","command":"dsh plugin --profile web add github:WhitePlusMS/dsh-git-graph"},
     stars: 10,
