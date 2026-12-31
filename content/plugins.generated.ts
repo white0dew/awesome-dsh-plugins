@@ -167343,6 +167343,22 @@ export const plugins = [
     latest: false,
   },
   {
+    id: "zexuanl070-del-dsh-intent-interpreter",
+    name: "dsh-intent-interpreter",
+    repoUrl: "https://github.com/zexuanl070-del/dsh-intent-interpreter",
+    repository: "zexuanl070-del/dsh-intent-interpreter",
+    description: {"en":"Adds a prompt optimizer to the DSH composer (five modes, streamed, undoable, never auto-sent) and appends a structured, advisory intent brief after each human message without changing the original.","zh":"在 DSH 输入框提供提示词优化（五种模式、流式输出、可撤销、绝不自动发送），并在每条人类消息后追加结构化「意图理解单」，原话不改。"},
+    category: "ui-themes",
+    primaryAction: {"type":"copy-install","command":"dsh plugin --profile web add github:zexuanl070-del/dsh-intent-interpreter"},
+    stars: 0,
+    verification: {
+      state: "community-discovered",
+      detail: communityDiscoveredDetail,
+    },
+    featured: false,
+    latest: false,
+  },
+  {
     id: "zfu691531-hash-dsh-codex-collab",
     name: "dsh-codex-collab",
     repoUrl: "https://github.com/zfu691531-hash/dsh-codex-collab",

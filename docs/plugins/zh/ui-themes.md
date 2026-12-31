@@ -2,7 +2,7 @@
 
 界面、终端客户端、主题和展示体验增强。
 
-**288 个目录条目** · [返回全部分类](index.md)
+**289 个目录条目** · [返回全部分类](index.md)
 
 ### [dsh-neo-skin](https://github.com/0nt-one/dsh-neo-skin)
 
@@ -2259,6 +2259,14 @@ Repository: `Zenjibad/llmtrim-stats-plugin`
 Live llmtrim savings dashboard inside the DeepSeek Harness (DSH) Web UI: a settings dashboard plus a rotating carousel stats strip under the composer.
 
 Install: `dsh plugin --profile web add github:Zenjibad/llmtrim-stats-plugin`
+
+### [dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter)
+
+Repository: `zexuanl070-del/dsh-intent-interpreter`
+
+在 DSH 输入框提供提示词优化（五种模式、流式输出、可撤销、绝不自动发送），并在每条人类消息后追加结构化「意图理解单」，原话不改。
+
+Install: `dsh plugin --profile web add github:zexuanl070-del/dsh-intent-interpreter`
 
 ### [dsh-balance-display](https://github.com/zhangjianyu1006156/dsh-balance-display)
 
