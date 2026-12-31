@@ -2,7 +2,7 @@
 
 Interfaces, terminal clients, themes, and presentation improvements.
 
-**288 catalog entries** · [Back to all categories](index.md)
+**289 catalog entries** · [Back to all categories](index.md)
 
 ### [dsh-neo-skin](https://github.com/0nt-one/dsh-neo-skin)
 
@@ -2259,6 +2259,14 @@ Repository: `Zenjibad/llmtrim-stats-plugin`
 Live llmtrim savings dashboard inside the DeepSeek Harness (DSH) Web UI: a settings dashboard plus a rotating carousel stats strip under the composer.
 
 Install: `dsh plugin --profile web add github:Zenjibad/llmtrim-stats-plugin`
+
+### [dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter)
+
+Repository: `zexuanl070-del/dsh-intent-interpreter`
+
+Adds a prompt optimizer to the DSH composer (five modes, streamed, undoable, never auto-sent) and appends a structured, advisory intent brief after each human message without changing the original.
+
+Install: `dsh plugin --profile web add github:zexuanl070-del/dsh-intent-interpreter`
 
 ### [dsh-balance-display](https://github.com/zhangjianyu1006156/dsh-balance-display)
 
